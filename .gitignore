@@ -1,0 +1,12 @@
+# build artifacts
+/target
+dist/
+
+# local working files (never shipped)
+*.log
+
+# editor/OS noise
+.vscode/
+.idea/
+.DS_Store
+*.swp
